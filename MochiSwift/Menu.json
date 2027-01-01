@@ -1,0 +1,1767 @@
+[
+ {
+  "name": "土豆烧鸡腿",
+  "time": "45 分钟",
+  "items": [
+   {
+    "name": "带骨鸡腿",
+    "much": "500g",
+    "en": "Chicken Drumstick / Mixed Cuts",
+    "swap": "整鸡剁块",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "土豆",
+    "much": "400g",
+    "en": "Potato",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "青椒",
+    "much": "100g",
+    "en": "Green Capsicum / Green Pepper",
+    "swap": "红、黄甜椒",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "姜",
+    "much": "3 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "蒜",
+    "much": "3 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "干辣椒",
+    "much": "3 个",
+    "en": "Long Chili (dried) / Crushed Chili",
+    "swap": "鲜辣椒",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "八角",
+    "much": "1 个",
+    "en": "Star Anise",
+    "swap": "五香粉少许",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "2 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "老抽",
+    "much": "1 茶匙",
+    "en": "Dark Soy Sauce",
+    "swap": "生抽加少许糖，颜色会浅",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "1 茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "1 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "鸡腿擦干，用油煎到皮金黄。",
+   "放姜、蒜、八角、干辣椒，炒出香味。",
+   "加生抽、老抽、糖，倒水没过鸡腿，煮 15 分钟。",
+   "放土豆块，盖上盖再煮 20 分钟。",
+   "放青椒块，开盖收汁；鸡腿最厚处切开没有血水才算熟。"
+  ]
+ },
+ {
+  "name": "肉末烧茄子",
+  "time": "25 分钟",
+  "items": [
+   {
+    "name": "长茄子",
+    "much": "500g",
+    "en": "Long Black Eggplant",
+    "swap": "圆茄切条",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "牛肉末",
+    "much": "200g",
+    "en": "Minced / Ground Beef",
+    "swap": "鸡肉末",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "3 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "姜",
+    "much": "2 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "小葱",
+    "much": "1 根",
+    "en": "Green Onion",
+    "swap": "少量洋葱末",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "辣豆瓣酱",
+    "much": "1 汤匙",
+    "en": "Chilli Bean Sauce",
+    "swap": "生抽加辣椒碎和蒜末",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "1 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "1 茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "米醋",
+    "much": "1 茶匙",
+    "en": "White Rice Vinegar",
+    "swap": "白醋，用量减三分之一",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "淀粉",
+    "much": "1 茶匙",
+    "en": "Corn Starch / Corn Flour",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "3 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "茄子切条，用 2 汤匙油煎软，盛出。",
+   "剩下的油把牛肉末炒散，炒到没有粉色。",
+   "加姜蒜末和辣豆瓣酱，炒出红油。",
+   "倒回茄子，加生抽、糖和半碗水，焖 5 分钟。",
+   "淋米醋和水淀粉收汁，撒葱花。"
+  ]
+ },
+ {
+  "name": "可乐鸡翅",
+  "time": "35 分钟",
+  "items": [
+   {
+    "name": "鸡翅",
+    "much": "600g",
+    "en": "Chicken Wings",
+    "swap": "带骨鸡腿",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "可乐",
+    "much": "330ml",
+    "en": "Cola",
+    "swap": "水加 2 汤匙糖",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "姜",
+    "much": "3 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "2 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "老抽",
+    "much": "1 茶匙",
+    "en": "Dark Soy Sauce",
+    "swap": "生抽加少许糖，颜色会浅",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "1 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "鸡翅两面各划两刀，擦干。",
+   "少油把鸡翅煎到两面金黄。",
+   "放姜片、生抽、老抽，倒可乐，基本没过鸡翅。",
+   "中小火煮 20 分钟。",
+   "开大火收到汁变稠，尝过再加盐；靠骨头的地方没有血水才算熟。"
+  ]
+ },
+ {
+  "name": "青椒炒鸡丁",
+  "time": "20 分钟",
+  "items": [
+   {
+    "name": "鸡胸肉",
+    "much": "250g",
+    "en": "Chicken Breast",
+    "swap": "去骨鸡腿肉",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "青椒",
+    "much": "250g",
+    "en": "Green Capsicum / Green Pepper",
+    "swap": "红、黄甜椒",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "胡萝卜",
+    "much": "100g",
+    "en": "Carrot",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "2 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "姜",
+    "much": "2 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "1 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "淀粉",
+    "much": "2 茶匙",
+    "en": "Corn Starch / Corn Flour",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "半茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "2 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "鸡胸肉切丁，拌生抽和淀粉，放 10 分钟。",
+   "青椒和胡萝卜切成一样大的丁。",
+   "热油，鸡丁炒到全部变白、中间熟透，盛出。",
+   "炒香姜蒜，先放胡萝卜炒 2 分钟，再放青椒。",
+   "鸡丁回锅，加糖和盐，翻匀。"
+  ]
+ },
+ {
+  "name": "番茄土豆炖牛肉",
+  "time": "约 2 小时，多半不用看着",
+  "items": [
+   {
+    "name": "牛肉块",
+    "much": "500g",
+    "en": "Beef Cubes",
+    "swap": "带骨鸡腿",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "番茄",
+    "much": "400g",
+    "en": "Tomato",
+    "swap": "罐装去皮番茄",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "土豆",
+    "much": "300g",
+    "en": "Potato",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "洋葱",
+    "much": "100g",
+    "en": "Onion (yellow/red)",
+    "swap": "红洋葱",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "姜",
+    "much": "3 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "八角",
+    "much": "1 个",
+    "en": "Star Anise",
+    "swap": "五香粉少许",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "2 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "1 茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "2 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "牛肉冷水下锅，煮开后撇掉浮沫，捞出。",
+   "热油炒软洋葱和一半番茄，炒到出汁。",
+   "放牛肉、姜、八角、生抽、糖，加热水没过，小火炖 75 分钟。",
+   "放土豆和剩下的番茄，再炖 25 分钟。",
+   "筷子能轻松扎透就好，加盐；还硬就再炖 20 分钟。"
+  ]
+ },
+ {
+  "name": "小白菜烧豆腐",
+  "time": "20 分钟",
+  "items": [
+   {
+    "name": "老豆腐",
+    "much": "1 盒（约 300g）",
+    "en": "Extra Firm Tofu",
+    "swap": "嫩豆腐，改成烧汤",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "小白菜",
+    "much": "250g",
+    "en": "Pakchoi",
+    "swap": "菠菜",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "2 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "蚝油",
+    "much": "1 汤匙",
+    "en": "Oyster Sauce",
+    "swap": "生抽加少许糖和淀粉",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "1 茶匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "淀粉",
+    "much": "1 茶匙",
+    "en": "Corn Starch / Corn Flour",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "2 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "豆腐切厚片，用厨房纸吸干水。",
+   "小火煎到两面金黄，盛出。",
+   "炒香蒜末，放小白菜炒到变软。",
+   "豆腐回锅，加蚝油、生抽和半碗水，煮 3 分钟。",
+   "淀粉加水调开，倒入收稠。"
+  ]
+ },
+ {
+  "name": "孜然烤羊排",
+  "time": "50 分钟",
+  "items": [
+   {
+    "name": "羊排",
+    "much": "600g",
+    "en": "Lamb Chops",
+    "swap": "带骨羊肉，炖久一点",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "洋葱",
+    "much": "100g",
+    "en": "Onion (yellow/red)",
+    "swap": "红洋葱",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "土豆",
+    "much": "300g",
+    "en": "Potato",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "3 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "孜然粉",
+    "much": "2 茶匙",
+    "en": "Cumin Powder",
+    "swap": "孜然粒碾碎",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "辣椒粉",
+    "much": "1 茶匙",
+    "en": "Red Chilli Powder",
+    "swap": "辣椒碎",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "1 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "2 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "1 茶匙",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "羊排擦干，抹上蒜末、孜然、辣椒粉、生抽、盐和一半油，放 15 分钟。",
+   "烤箱预热到 200 度；土豆切薄块，和洋葱拌上剩下的油铺在烤盘里。",
+   "羊排放在上面，烤 15 分钟。",
+   "翻面再烤 10 到 15 分钟，烤到边上焦黄。",
+   "切开最厚处看一眼，不够熟就再烤 5 分钟；出炉再撒一点孜然。"
+  ]
+ },
+ {
+  "name": "肉末四季豆",
+  "time": "25 分钟",
+  "items": [
+   {
+    "name": "四季豆",
+    "much": "400g",
+    "en": "Green Beans",
+    "swap": "冷冻四季豆",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "牛肉末",
+    "much": "200g",
+    "en": "Minced / Ground Beef",
+    "swap": "鸡肉末",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "干辣椒",
+    "much": "4 个",
+    "en": "Long Chili (dried) / Crushed Chili",
+    "swap": "鲜辣椒",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "蒜",
+    "much": "3 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "姜",
+    "much": "2 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "1 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "半茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "3 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "四季豆掐头去筋，掰成段，擦干。",
+   "中火用 2 汤匙油慢炒约 10 分钟，炒到起皱，盛出。",
+   "剩下的油把牛肉末炒散炒熟。",
+   "加干辣椒和姜蒜末炒香。",
+   "四季豆回锅，加生抽和糖，再炒 3 分钟；必须熟透，没熟会中毒。"
+  ]
+ },
+ {
+  "name": "辣炒鸡胗",
+  "time": "30 分钟",
+  "items": [
+   {
+    "name": "鸡胗",
+    "much": "400g",
+    "en": "Chicken Gizzards",
+    "swap": "鸡胸肉（炒的时间减半）",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "青椒",
+    "much": "200g",
+    "en": "Green Capsicum / Green Pepper",
+    "swap": "红、黄甜椒",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "干辣椒",
+    "much": "6 个",
+    "en": "Long Chili (dried) / Crushed Chili",
+    "swap": "鲜辣椒",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "蒜",
+    "much": "4 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "姜",
+    "much": "3 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "2 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "淀粉",
+    "much": "1 茶匙",
+    "en": "Corn Starch / Corn Flour",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "半茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "3 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "鸡胗撕掉筋膜，洗净切薄片，拌 1 汤匙生抽和淀粉。",
+   "大火热油，鸡胗炒 4 到 5 分钟，炒到全部变色、切开不带红，盛出。",
+   "炒香姜蒜和干辣椒。",
+   "放青椒，炒到边上有点焦。",
+   "鸡胗回锅，加剩下的生抽和糖，大火翻 1 分钟。"
+  ]
+ },
+ {
+  "name": "蘑菇炒鸡片",
+  "time": "20 分钟",
+  "items": [
+   {
+    "name": "口蘑",
+    "much": "250g",
+    "en": "White / Brown Mushroom",
+    "swap": "罐头蘑菇",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "鸡胸肉",
+    "much": "200g",
+    "en": "Chicken Breast",
+    "swap": "去骨鸡腿肉",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "2 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "小葱",
+    "much": "1 根",
+    "en": "Green Onion",
+    "swap": "少量洋葱末",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "蚝油",
+    "much": "1 汤匙",
+    "en": "Oyster Sauce",
+    "swap": "生抽加少许糖和淀粉",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "1 茶匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "淀粉",
+    "much": "1 茶匙",
+    "en": "Corn Starch / Corn Flour",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "2 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "鸡胸肉切薄片，拌生抽和淀粉。",
+   "热油，鸡片炒到变白熟透，盛出。",
+   "口蘑切片下锅，炒到水分收干。",
+   "加蒜末和蚝油，翻匀。",
+   "鸡片回锅，撒葱花。"
+  ]
+ },
+ {
+  "name": "蒜香辣烤鸡翅",
+  "time": "50 分钟",
+  "items": [
+   {
+    "name": "鸡翅",
+    "much": "700g",
+    "en": "Chicken Wings",
+    "swap": "带骨鸡腿",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "5 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "辣椒粉",
+    "much": "2 茶匙",
+    "en": "Red Chilli Powder",
+    "swap": "辣椒碎",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "孜然粉",
+    "much": "1 茶匙",
+    "en": "Cumin Powder",
+    "swap": "孜然粒碾碎",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "2 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "1 茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "1 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "鸡翅划两刀，拌上蒜末和所有调料，放 15 分钟，放一晚更好（放冰箱）。",
+   "烤箱预热到 200 度，烤盘铺纸。",
+   "鸡翅皮朝下摆开，烤 20 分钟。",
+   "翻面再烤 15 分钟，烤到皮焦。",
+   "靠骨头的地方没有血水才算熟。"
+  ]
+ },
+ {
+  "name": "圆白菜粉丝炒肉末",
+  "time": "20 分钟",
+  "items": [
+   {
+    "name": "圆白菜",
+    "much": "400g",
+    "en": "Green Cabbage",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "粉丝",
+    "much": "80g",
+    "en": "Glass Noodles / Mung Bean Noodle",
+    "swap": "米粉",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "牛肉末",
+    "much": "200g",
+    "en": "Minced / Ground Beef",
+    "swap": "鸡肉末",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "2 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "小葱",
+    "much": "1 根",
+    "en": "Green Onion",
+    "swap": "少量洋葱末",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "生抽",
+    "much": "2 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "老抽",
+    "much": "半茶匙",
+    "en": "Dark Soy Sauce",
+    "swap": "生抽加少许糖，颜色会浅",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "白胡椒粉",
+    "much": "少许",
+    "en": "White Pepper Powder",
+    "swap": "黑胡椒粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "2 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "粉丝用温水泡软，剪短；圆白菜切丝。",
+   "热油把牛肉末炒散炒熟。",
+   "加蒜末和圆白菜，大火炒到变软。",
+   "放粉丝、生抽、老抽和小半碗水。",
+   "炒到水收干，撒胡椒和葱花。"
+  ]
+ },
+ {
+  "name": "口蘑焖鸡腿",
+  "time": "40 分钟",
+  "items": [
+   {
+    "name": "带骨鸡腿",
+    "much": "500g",
+    "en": "Chicken Drumstick / Mixed Cuts",
+    "swap": "整鸡剁块",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "口蘑",
+    "much": "250g",
+    "en": "White / Brown Mushroom",
+    "swap": "罐头蘑菇",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "3 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "姜",
+    "much": "3 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "蚝油",
+    "much": "1 汤匙",
+    "en": "Oyster Sauce",
+    "swap": "生抽加少许糖和淀粉",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "1 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "老抽",
+    "much": "半茶匙",
+    "en": "Dark Soy Sauce",
+    "swap": "生抽加少许糖，颜色会浅",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "淀粉",
+    "much": "1 茶匙",
+    "en": "Corn Starch / Corn Flour",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "1 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "鸡腿擦干，煎到皮金黄。",
+   "放姜蒜和对半切的口蘑，炒到口蘑变软。",
+   "加蚝油、生抽、老抽和一碗水。",
+   "盖上盖小火焖 25 分钟，中间翻一次。",
+   "淀粉加水调开，倒入收稠；鸡腿最厚处没有血水才算熟。"
+  ]
+ },
+ {
+  "name": "黄瓜木耳炒蛋",
+  "time": "20 分钟，另加泡发",
+  "items": [
+   {
+    "name": "黄瓜",
+    "much": "300g",
+    "en": "Cucumber",
+    "swap": "西葫芦",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "干木耳",
+    "much": "10g",
+    "en": "Dried Fungus",
+    "swap": "口蘑",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "鸡蛋",
+    "much": "4 个",
+    "en": "Eggs",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "2 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "小葱",
+    "much": "1 根",
+    "en": "Green Onion",
+    "swap": "少量洋葱末",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "油",
+    "much": "2 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "木耳用冷水泡 1 小时左右，不要过夜，洗净后煮 3 分钟。",
+   "鸡蛋打散炒熟，盛出。",
+   "炒香蒜末，放木耳炒 2 分钟。",
+   "放黄瓜片，加盐，大火炒 1 分钟。",
+   "鸡蛋回锅，撒葱花翻匀。"
+  ]
+ },
+ {
+  "name": "白萝卜炖牛肉",
+  "time": "约 2 小时，多半不用看着",
+  "items": [
+   {
+    "name": "牛肉块",
+    "much": "500g",
+    "en": "Beef Cubes",
+    "swap": "带骨鸡腿",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "白萝卜",
+    "much": "500g",
+    "en": "White Radish",
+    "swap": "土豆（口感不同）",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "姜",
+    "much": "4 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "干辣椒",
+    "much": "3 个",
+    "en": "Long Chili (dried) / Crushed Chili",
+    "swap": "鲜辣椒",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "八角",
+    "much": "1 个",
+    "en": "Star Anise",
+    "swap": "五香粉少许",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "香叶",
+    "much": "2 片",
+    "en": "Bay Leaves",
+    "swap": "不放也行",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "2 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "老抽",
+    "much": "1 茶匙",
+    "en": "Dark Soy Sauce",
+    "swap": "生抽加少许糖，颜色会浅",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "1 茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "1 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "牛肉冷水下锅，煮开后撇掉浮沫，捞出。",
+   "热油炒香姜、八角、香叶、干辣椒，放牛肉炒两分钟。",
+   "加生抽、老抽、糖和热水没过，小火炖 80 分钟。",
+   "放萝卜块，再炖 25 分钟。",
+   "筷子能轻松扎透就好，加盐；还硬就再炖 20 分钟。"
+  ]
+ },
+ {
+  "name": "辣子鸡丁",
+  "time": "30 分钟",
+  "items": [
+   {
+    "name": "鸡胸肉",
+    "much": "400g",
+    "en": "Chicken Breast",
+    "swap": "去骨鸡腿肉",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "干辣椒",
+    "much": "15 个",
+    "en": "Long Chili (dried) / Crushed Chili",
+    "swap": "鲜辣椒",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "蒜",
+    "much": "5 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "姜",
+    "much": "3 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "小葱",
+    "much": "2 根",
+    "en": "Green Onion",
+    "swap": "少量洋葱末",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "生抽",
+    "much": "1 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "淀粉",
+    "much": "3 汤匙",
+    "en": "Corn Starch / Corn Flour",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "1 茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "5 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "鸡胸肉切小丁，拌生抽和一点盐，放 10 分钟，再裹上淀粉。",
+   "多放点油，中大火把鸡丁分两次煎到焦黄、中间熟透，盛出。",
+   "锅里留 1 汤匙油，小火炒香剪成段的干辣椒和姜蒜，别炒黑。",
+   "鸡丁回锅，加糖和盐，大火翻匀。",
+   "撒葱段出锅。"
+  ]
+ },
+ {
+  "name": "胡萝卜炖羊排",
+  "time": "约 1 小时 45 分钟，多半不用看着",
+  "items": [
+   {
+    "name": "羊排",
+    "much": "600g",
+    "en": "Lamb Chops",
+    "swap": "带骨羊肉，炖久一点",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "胡萝卜",
+    "much": "300g",
+    "en": "Carrot",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "洋葱",
+    "much": "100g",
+    "en": "Onion (yellow/red)",
+    "swap": "红洋葱",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "姜",
+    "much": "4 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "孜然粉",
+    "much": "1 茶匙",
+    "en": "Cumin Powder",
+    "swap": "孜然粒碾碎",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "香叶",
+    "much": "2 片",
+    "en": "Bay Leaves",
+    "swap": "不放也行",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "1 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "1 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "羊排冷水下锅，煮开后撇掉浮沫，捞出。",
+   "热油炒软洋葱，放姜、香叶、孜然和羊排炒两分钟。",
+   "加生抽和热水没过，小火炖 60 分钟。",
+   "放胡萝卜块，再炖 25 分钟。",
+   "肉能轻松离骨就好，加盐；还硬就再炖 20 分钟。"
+  ]
+ },
+ {
+  "name": "肉末辣豆腐",
+  "time": "20 分钟",
+  "items": [
+   {
+    "name": "老豆腐",
+    "much": "1 盒（约 300g）",
+    "en": "Extra Firm Tofu",
+    "swap": "嫩豆腐，改成烧汤",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "牛肉末",
+    "much": "150g",
+    "en": "Minced / Ground Beef",
+    "swap": "鸡肉末",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "小葱",
+    "much": "1 根",
+    "en": "Green Onion",
+    "swap": "少量洋葱末",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "3 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "姜",
+    "much": "2 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "辣豆瓣酱",
+    "much": "1.5 汤匙",
+    "en": "Chilli Bean Sauce",
+    "swap": "生抽加辣椒碎和蒜末",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "1 茶匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "半茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "淀粉",
+    "much": "2 茶匙",
+    "en": "Corn Starch / Corn Flour",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "2 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "豆腐切小块，在加了盐的开水里煮 2 分钟，捞出。",
+   "热油把牛肉末炒散，炒到没有粉色、有点焦。",
+   "加姜蒜末和辣豆瓣酱，小火炒出红油。",
+   "放豆腐、生抽、糖和一碗水，煮 5 分钟。",
+   "水淀粉分两次倒入收稠，撒葱花。"
+  ]
+ },
+ {
+  "name": "烤鸡腿配土豆",
+  "time": "60 分钟",
+  "items": [
+   {
+    "name": "带骨鸡腿",
+    "much": "600g",
+    "en": "Chicken Drumstick / Mixed Cuts",
+    "swap": "整鸡剁块",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "土豆",
+    "much": "400g",
+    "en": "Potato",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "胡萝卜",
+    "much": "150g",
+    "en": "Carrot",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "蒜",
+    "much": "4 瓣",
+    "en": "Garlic",
+    "swap": "蒜粉",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "辣椒粉",
+    "much": "1 茶匙",
+    "en": "Red Chilli Powder",
+    "swap": "辣椒碎",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "孜然粉",
+    "much": "1 茶匙",
+    "en": "Cumin Powder",
+    "swap": "孜然粒碾碎",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "2 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "2 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "鸡腿划几刀，拌上蒜末、辣椒粉、孜然、生抽，放 15 分钟。",
+   "烤箱预热到 200 度；土豆、胡萝卜切块，拌油和盐铺在烤盘里。",
+   "鸡腿皮朝上放在菜上面，烤 25 分钟。",
+   "把菜翻一翻，再烤 15 分钟。",
+   "鸡腿最厚处切开没有血水才算熟，不够就再烤 5 到 10 分钟。"
+  ]
+ },
+ {
+  "name": "葱油拌面配煎蛋生菜",
+  "time": "20 分钟",
+  "items": [
+   {
+    "name": "鸡蛋面",
+    "much": "200g",
+    "en": "Chinese Egg Noodles",
+    "swap": "意大利细面",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "鸡蛋",
+    "much": "2 个",
+    "en": "Eggs",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "生菜",
+    "much": "200g",
+    "en": "Romaine / Iceberg Lettuce",
+    "swap": "小白菜",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "小葱",
+    "much": "4 根",
+    "en": "Green Onion",
+    "swap": "少量洋葱末",
+    "tamimi": true,
+    "home": false
+   },
+   {
+    "name": "生抽",
+    "much": "2 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "老抽",
+    "much": "1 茶匙",
+    "en": "Dark Soy Sauce",
+    "swap": "生抽加少许糖，颜色会浅",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "1 茶匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "油",
+    "much": "3 汤匙",
+    "en": "Corn Oil",
+    "swap": "葵花籽油",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "小葱切段，小火用油慢慢炸到焦黄。",
+   "关火，加生抽、老抽、糖，搅到化开。",
+   "另用平底锅煎两个鸡蛋。",
+   "面按包装时间煮熟，最后 20 秒放生菜烫一下。",
+   "沥干，拌葱油汁，盖上煎蛋。"
+  ]
+ },
+ {
+  "name": "卤鸡胗",
+  "time": "60 分钟",
+  "items": [
+   {
+    "name": "鸡胗",
+    "much": "500g",
+    "en": "Chicken Gizzards",
+    "swap": "鸡胸肉（炒的时间减半）",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "鸡蛋",
+    "much": "4 个",
+    "en": "Eggs",
+    "tamimi": false,
+    "home": false
+   },
+   {
+    "name": "姜",
+    "much": "4 片",
+    "en": "Ginger",
+    "swap": "姜粉，用量减到约四分之一",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "干辣椒",
+    "much": "4 个",
+    "en": "Long Chili (dried) / Crushed Chili",
+    "swap": "鲜辣椒",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "八角",
+    "much": "2 个",
+    "en": "Star Anise",
+    "swap": "五香粉少许",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "香叶",
+    "much": "2 片",
+    "en": "Bay Leaves",
+    "swap": "不放也行",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "生抽",
+    "much": "4 汤匙",
+    "en": "Light Soy Sauce",
+    "swap": "普通酱油（Soy Sauce）",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "老抽",
+    "much": "1 汤匙",
+    "en": "Dark Soy Sauce",
+    "swap": "生抽加少许糖，颜色会浅",
+    "tamimi": true,
+    "home": true
+   },
+   {
+    "name": "糖",
+    "much": "1 汤匙",
+    "en": "Fine Sugar",
+    "tamimi": false,
+    "home": true
+   },
+   {
+    "name": "盐",
+    "much": "适量",
+    "en": "Salt (iodized)",
+    "tamimi": false,
+    "home": true
+   }
+  ],
+  "steps": [
+   "鸡蛋煮 8 分钟，剥壳；鸡胗撕掉筋膜，洗净。",
+   "鸡胗冷水下锅，煮开后再煮 3 分钟，捞出冲净。",
+   "锅里放所有调料和 800 毫升水，烧开。",
+   "放鸡胗和鸡蛋，小火煮 40 分钟。",
+   "关火泡着，吃的时候切片；吃不完连汁放冰箱，两三天内吃完。"
+  ]
+ }
+]

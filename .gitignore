@@ -1,0 +1,9 @@
+.build/
+.swiftpm/
+build/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+/MochiSwift/lib/
+/MochiSwift/voice/
+/*.app/
